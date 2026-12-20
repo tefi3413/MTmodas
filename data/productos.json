@@ -1278,25 +1278,33 @@
     "id": 76,
     "nombre": "Pantalón palazzo celeste",
     "precio": 17000,
-    "talles": [],
+    "talles": [
+      "M"
+    ],
     "categoria": "pantalones",
     "imagenes": [
       "img/pantalones/palazzo_celeste.jpg",
       "img/pantalones/palazzo_celeste_espalda.jpg"
     ],
     "descripcion": "Pantalón palazzo celeste con pinzas, súper fresco y cómodo para el verano.",
-    "stock": []
+    "stock": [
+      1
+    ]
   },
   {
     "id": 77,
     "nombre": "Vestido verde floreado",
     "precio": 15000,
-    "talles": [],
+    "talles": [
+      "Único"
+    ],
     "categoria": "vestidos",
     "imagenes": [
       "img/vestidos/vestido_verde_floreado.jpg"
     ],
     "descripcion": "Vestido midi verde con florcitas, breteles finos, lazo en el escote y tajo al costado.",
-    "stock": []
+    "stock": [
+      1
+    ]
   }
 ]
